@@ -1,0 +1,440 @@
+
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+
+}
+.bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width:100%;
+    object-fit: cover;
+    z-index: -1;
+    
+}
+.background
+{
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.menu {
+    display: flex;
+    position: relative;
+    z-index: 1;
+    color:black;
+    padding: 20px;
+    justify-content: space-between;
+
+}
+.nav-left
+{
+    display:flex;
+    position: fixed;   
+    height:50px;
+    width:205px;
+    background:rgba(0, 0, 0, 0.2);
+    align-items: center;
+    padding: 10px;
+    justify-content: center;
+    list-style: none;
+    border-color: 1px solid white;
+    cursor: pointer;
+    
+}
+.nav-right
+{
+
+    display:flex;
+    position: fixed;
+    right: 0;
+    height:50px;
+    width:605px;
+    background-color:rgba(0, 0, 0, 0.2);
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    list-style: none;
+    cursor: pointer;
+    
+    
+   
+}
+.nav-left a
+{
+    text-decoration: none;
+    color: black;
+}
+.nav-right a
+{
+    text-decoration: none;
+    color: black;
+}
+.nav-right .services
+{
+    border:1px solid white;
+    padding: 25px 30px
+}
+.nav-right .projects
+{
+    border:1px solid white;
+    padding: 25px 30px;
+}
+
+.nav-right .about
+{
+    border:1px solid white;
+    padding: 25px 30px;
+}
+
+.nav-right .careers
+{
+    border:1px solid white;
+    padding: 25px 30px;
+}
+
+.nav-right .contact
+{
+    border:1px solid white;
+    padding: 25px 30px;
+}
+
+.nav-right .call
+{
+    border:1px solid white;
+    background-color: rgb(241, 122, 43);
+    padding: 25px 30px;
+}
+.nav-right .services:hover
+{
+    background-color: azure;
+    padding: 25px 30px;
+
+}
+.nav-right .projects:hover
+{
+     background-color: azure;
+    padding: 25px 30px;
+}
+
+.nav-right .about:hover
+{
+    background-color: azure;
+    padding: 25px 30px;
+}
+
+.nav-right .careers:hover
+{
+     background-color: azure;
+    padding: 25px 30px;
+}
+
+.nav-right .contact:hover
+{
+    background-color: azure;
+    padding: 25px 30px;
+}
+
+.nav-right .call:hover
+{
+     background-color:black;
+     color:white;
+    padding: 25px 30px;
+}
+.nav-left .mcr
+{
+ border:1px solid white;
+    padding: 15px 50px;
+}
+.nav-left .mcr:hover
+{
+    background-color: azure;
+    padding: 15px 50px;
+}
+.content
+{
+     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight:bolder;
+     letter-spacing: 0.05em;
+     font-size:xx-large;
+     padding: 200px 350px;
+     color: whitesmoke;
+     font-weight: bolder;
+
+     
+}
+.para
+{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.buttons
+{
+    display: flex;
+    margin: -200px 350px;
+}
+.buttons button
+{ 
+
+    padding:20px 70px;
+    margin: 0px 10px;
+    font-size: small;
+    color: whitesmoke;
+    border-color:whitesmoke;
+    cursor: pointer;
+    background-color: rgb(241, 122, 43);
+}
+.buttons button:hover
+{
+    background-color: black;
+    border-color: orange;
+
+}
+.our-services
+{
+   
+   padding: 20px 20px;
+   height:1000px;
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.our-services .detail li
+{
+    margin: 20px 200px;
+}
+.cards
+{
+display: grid;
+grid-template-columns: repeat(4,1fr);
+gap:20px;
+align-items: center;
+justify-content: center;
+margin: 50px 200px;
+cursor: pointer;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cards :hover
+{
+    transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  color:black;
+}
+.card1
+{
+    justify-content: center;
+    align-items: center;
+    padding: 130px 50px;
+    border-radius: 20px;
+    background-color:#f1ebebc0;
+    color:burlywood;
+    
+}
+
+.card2
+{
+    padding: 130px 50px;
+    border-radius: 20px;
+    background-color:rgba(241, 235, 235, 0.753);
+     color:burlywood;
+}
+.card3
+{
+    padding: 130px 50px;
+    border-radius: 20px;
+    background-color:rgba(241, 235, 235, 0.753);
+     color:burlywood;
+}
+.card4
+{
+    padding: 130px 50px;
+    border-radius: 20px;
+    background-color:rgba(241, 235, 235, 0.753);
+     color:burlywood;
+}
+.card5
+{
+    padding: 130px 50px;
+    border-radius: 20px;
+    background-color:rgba(241, 235, 235, 0.753);
+    color:burlywood;
+
+}
+.card6
+{
+    padding: 130px 50px;
+    border-radius: 20px;
+    background-color:rgba(241, 235, 235, 0.753);
+    color:burlywood;
+}
+.card7
+{
+    padding: 130px 50px;
+    border-radius: 20px;
+    background-color:rgba(241, 235, 235, 0.753);
+    color:burlywood;
+}
+.card8
+{
+    padding: 130px 50px;
+    border-radius: 20px;
+    background-color:rgba(241, 235, 235, 0.753);
+    color:burlywood;
+}
+.our-projects
+{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: orangered;
+    margin: 10px  50px;
+    font-size: xx-large;
+    height: 1200px;
+
+
+}
+.head1
+{
+    font-size:1.5em;
+}
+.head2
+{
+    font-size: 2em;
+}
+.images {
+    display: grid;  
+    grid-template-columns: repeat(3,1fr);           
+    height:50vh;
+    width:100%;
+    gap:20px;
+    cursor: pointer;
+}
+
+.images img {          
+    width: 500px;               
+    height: 450px;               
+    border-radius: 8px;
+    object-fit: cover;
+    transition: transform 0.3s ease;box-shadow: #f1ebebc0;
+
+}
+.images img:hover
+{
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    
+}
+.image-card
+{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.image-card .caption
+{
+    position: absolute;
+    opacity:0;
+    transition: opacity 0.4s ease;
+    
+}
+.image-card:hover .caption
+{
+    opacity:2;
+    color:whitesmoke;
+    transform: scale(1.09);
+    font-size: xx-large;
+    font-weight: bolder;
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 20px 20px;
+    border-radius: 20px;
+    
+}
+.abouts{
+
+    display: flex;
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+
+}
+.abouts-img
+{
+ position: absolute;
+    top: 0;
+    left: 0;
+    height: 850px;
+    width:100%;
+    object-fit: cover;
+    z-index: -1;
+    
+}
+.abouts-content
+{
+    position: absolute;
+    z-index: 1;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 20px 40px;
+    color:rgb(241, 122, 43);
+} 
+.employee
+{
+    margin: 550px 50px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+
+}
+.emp
+{
+    display: flex;
+    gap:100px;
+    color: white;
+    font-size: 1.2em;
+}
+/* .emp h1
+{
+    border-bottom: 1px solid whitesmoke; 
+    border-width: 1px;
+} */
+.ceo
+{
+    display: flex;
+    position: absolute;
+    color: white;
+    justify-content: center;
+    margin:750px 800px;
+  
+}
+.clients
+{
+    display: flex;
+    gap:250px;
+    padding:50px 150px;
+    line-height: 1.8;
+}
+.callnow
+{
+    line-height: 0.3;
+    margin: 25px;
+    
+}
+.mybutton button
+{
+    display: inline;
+    padding: 20px 70px;
+    white-space: nowrap;
+    background-color: orangered;
+    border: none;
+    margin: 60px 0px;
+}
+.footer
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height:150px;
+    background-color: black;
+}
